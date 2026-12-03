@@ -1,0 +1,15 @@
+,n_missing,pct
+city,0,0.0
+province,0,0.0
+island,0,0.0
+time_local,0,0.0
+time_utc,0,0.0
+pm2_5,0,0.0
+pm10,0,0.0
+carbon_monoxide,0,0.0
+nitrogen_dioxide,0,0.0
+sulphur_dioxide,0,0.0
+ozone,0,0.0
+dust,0,0.0
+uv_index,0,0.0
+us_aqi,744,0.0633

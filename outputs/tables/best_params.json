@@ -1,0 +1,22 @@
+{
+  "rf": {
+    "n_estimators": 200,
+    "min_samples_leaf": 10,
+    "max_samples": 0.7,
+    "max_features": 0.5,
+    "max_depth": 20
+  },
+  "xgb": {
+    "subsample": 0.8,
+    "reg_lambda": 5,
+    "reg_alpha": 1,
+    "min_child_weight": 5,
+    "max_depth": 6,
+    "learning_rate": 0.02,
+    "colsample_bytree": 0.5,
+    "n_estimators": 1999
+  },
+  "selection": "RMSE validation",
+  "n_iter": 20,
+  "tune_frac": 0.2
+}

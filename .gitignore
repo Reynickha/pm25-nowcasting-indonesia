@@ -1,0 +1,18 @@
+# Lingkungan Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data dan artefak besar (dibuat ulang oleh notebook)
+outputs/data/
+outputs/models/
+*.parquet
+
+# Dataset mentah (unduh dari Kaggle, lihat README)
+Dataset/
+
+# File sementara Office/OS
+~$*
+.DS_Store
+Thumbs.db

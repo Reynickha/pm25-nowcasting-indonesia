@@ -1,0 +1,33 @@
+{
+  "n_rows": 1176029,
+  "n_cols": 14,
+  "n_cities": 31,
+  "start_utc": "2022-08-04 00:00:00+00:00",
+  "end_utc_min_city": "2026-12-01 14:00:00+00:00",
+  "end_utc_max_city": "2026-12-01 16:00:00+00:00",
+  "duplicates_city_time": 0,
+  "missing": {
+    "city": 0,
+    "province": 0,
+    "island": 0,
+    "time_local": 0,
+    "time_utc": 0,
+    "pm2_5": 0,
+    "pm10": 0,
+    "carbon_monoxide": 0,
+    "nitrogen_dioxide": 0,
+    "sulphur_dioxide": 0,
+    "ozone": 0,
+    "dust": 0,
+    "uv_index": 0,
+    "us_aqi": 744
+  },
+  "total_missing_hours": 0,
+  "n_pm25_gt_pm10": 121,
+  "acf_lag1_median": 0.9568822581165876,
+  "persistence_full_data": {
+    "MAE": 2.4195214617711933,
+    "RMSE": 10.141533763491223,
+    "R2": 0.9240041031331913
+  }
+}

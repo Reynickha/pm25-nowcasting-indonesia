@@ -1,0 +1,76 @@
+{
+  "global": {
+    "Persistence": {
+      "MAE": 3.8602,
+      "RMSE": 19.4076,
+      "R2": 0.9146,
+      "n": 271529.0,
+      "skill_vs_persistence": 0.0
+    },
+    "RF": {
+      "MAE": 4.0497,
+      "RMSE": 43.9464,
+      "R2": 0.5623,
+      "n": 271529.0,
+      "skill_vs_persistence": -1.2644
+    },
+    "XGBoost": {
+      "MAE": 4.1684,
+      "RMSE": 44.2816,
+      "R2": 0.5556,
+      "n": 271529.0,
+      "skill_vs_persistence": -1.2817
+    }
+  },
+  "wins_rmse_per_city": {
+    "RF": 18,
+    "XGBoost": 13
+  },
+  "wilcoxon": {
+    "MAE": {
+      "statistic": 171.0,
+      "p_value": 0.13531
+    },
+    "RMSE": {
+      "statistic": 211.0,
+      "p_value": 0.479773
+    }
+  },
+  "dm_significant_counts": {
+    "RF": {
+      "ae": 13,
+      "se": 7
+    },
+    "XGBoost": {
+      "ae": 5,
+      "se": 8
+    }
+  },
+  "by_pm25_level": {
+    "Persistence": {
+      "Rendah": 2.1212,
+      "Sedang": 32.5504,
+      "Tinggi": 10.1564
+    },
+    "RF": {
+      "Rendah": 1.7622,
+      "Sedang": 77.0156,
+      "Tinggi": 7.2228
+    },
+    "XGBoost": {
+      "Rendah": 1.7878,
+      "Sedang": 77.6175,
+      "Tinggi": 7.118
+    }
+  },
+  "timing_s": {
+    "RF": {
+      "fit_s": 259.8,
+      "predict_s": 2.1
+    },
+    "XGBoost": {
+      "fit_s": 87.9,
+      "predict_s": 1.5
+    }
+  }
+}

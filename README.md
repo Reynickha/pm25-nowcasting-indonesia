@@ -93,7 +93,3 @@ Versi paket yang dipakai untuk hasil di atas tercatat di `outputs/env.json` (pan
 - Model berbasis pohon tidak dapat mengekstrapolasi di atas rentang data latih.
 - XGBoost mencapai batas 2.000 pohon, dan ruang pencarian RF dibatasi oleh kapasitas memori 16 GB.
 - Belum memakai variabel meteorologi, dan horizon prediksi hanya satu jam.
-
-## Sitasi
-
-Paper sedang dalam proses penulisan. Sitasi akan ditambahkan setelah terbit.
